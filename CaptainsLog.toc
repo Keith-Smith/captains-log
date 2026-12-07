@@ -1,0 +1,13 @@
+## Interface: 16001, 120007, 120100, 110000, 110002
+## Title: CaptainsLog
+## Notes: Background data-logger for quests and a manual personal journal with UI.
+## Author: AI
+## Version: 1.2.0
+## SavedVariables: CaptainsLogDB
+## AllowLoadGameType: camelot, standard
+## X-GameType: Camelot [AllowLoadGameType camelot]
+## X-GameType: Standard [AllowLoadGameType standard]
+
+CaptainsLogData.lua
+CaptainsLog.lua
+CaptainsLogUI.lua

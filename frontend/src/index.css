@@ -1,0 +1,36 @@
+:root {
+  --bg-dark: #0f0b07;
+  --panel-bg: #1c140d;
+  --parchment-bg: #f5eedc;
+  --parchment-text: #1a0e05;
+  --gold-accent: #f59e0b;
+  --gold-border: #8c6a27;
+  --dark-wood: #2a1b0e;
+  --green-health: #22c55e;
+  --blue-mana: #2563eb;
+  --font-heading: 'Cinzel', serif;
+  --font-body: 'Crimson Pro', Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: #e2e8f0;
+  font-family: var(--font-body);
+  font-size: 19px;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 24px;
+}
+
+#root {
+  width: 100%;
+  max-width: 900px;
+}
